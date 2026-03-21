@@ -7,7 +7,7 @@ function saveTasks(){
 
 function addTask(){
     let input = document.getElementById("taskInput");
-    let text = input.ariaValueMax.trim();
+    let text = input.value.trim();
     if (text === "") return;
     tasks.push({ text, completed : false});
     input.value = "";
@@ -40,7 +40,7 @@ function toggleTask(index){
      displayTasks();
 }
 function deleteTask(index){
-    task.splice(index, 1);
+    tasks.splice(index, 1);
     saveTasks();
     displayTasks();
 }
